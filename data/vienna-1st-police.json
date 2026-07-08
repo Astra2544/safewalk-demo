@@ -1,0 +1,9 @@
+[
+  { "id": "pol-deutschmeister", "label": "PI Deutschmeisterplatz", "lat": 48.2167, "lng": 16.3676, "address": "Deutschmeisterplatz 3, 1010 Wien" },
+  { "id": "pol-schottenring", "label": "PI Schottenring", "lat": 48.2148, "lng": 16.3690, "address": "Schottenring 7-9, 1010 Wien" },
+  { "id": "pol-stubenring", "label": "PI Stubenring", "lat": 48.2103, "lng": 16.3793, "address": "Stubenring 1, 1010 Wien" },
+  { "id": "pol-goethegasse", "label": "PI Goethegasse", "lat": 48.2032, "lng": 16.3680, "address": "Goethegasse 1, 1010 Wien" },
+  { "id": "pol-minoritenplatz", "label": "PI Minoritenplatz", "lat": 48.2090, "lng": 16.3658, "address": "Minoritenplatz 9, 1010 Wien" },
+  { "id": "pol-laurenzerberg", "label": "PI Laurenzerberg", "lat": 48.2119, "lng": 16.3756, "address": "Laurenzerberg 2, 1010 Wien" },
+  { "id": "pol-brandstaette", "label": "PI Brandstätte", "lat": 48.2098, "lng": 16.3713, "address": "Brandstätte 4, 1010 Wien" }
+]

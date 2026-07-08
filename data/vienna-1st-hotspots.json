@@ -1,0 +1,14 @@
+[
+  { "id": "schwedenplatz", "label": "Schwedenplatz / Donaukanal", "lat": 48.2118, "lng": 16.3781, "severity": 3, "reason": "Late-night drug scene and reported assaults along the canal promenade." },
+  { "id": "karlsplatz-resselpark", "label": "Karlsplatz / Resselpark", "lat": 48.2008, "lng": 16.3700, "severity": 3, "reason": "Long-running drug dealing area, especially at night." },
+  { "id": "schottenring-u", "label": "Schottenring U-Bahn", "lat": 48.2175, "lng": 16.3670, "severity": 2, "reason": "Reported pickpocketing and harassment around the entrances." },
+  { "id": "stephansplatz-night", "label": "Stephansplatz at night", "lat": 48.2085, "lng": 16.3725, "severity": 1, "reason": "Pickpocket activity targeting tourists; otherwise central and busy." },
+  { "id": "naglergasse", "label": "Naglergasse alley", "lat": 48.2100, "lng": 16.3680, "severity": 2, "reason": "Narrow, poorly lit alley after midnight." },
+  { "id": "schoenlaterngasse", "label": "Schoenlaterngasse", "lat": 48.2095, "lng": 16.3760, "severity": 1, "reason": "Quiet narrow alley, low pedestrian traffic late." },
+  { "id": "am-hof-night", "label": "Am Hof side streets", "lat": 48.2110, "lng": 16.3680, "severity": 1, "reason": "Side streets sparsely lit late." },
+  { "id": "morzinplatz", "label": "Morzinplatz", "lat": 48.2128, "lng": 16.3760, "severity": 2, "reason": "Adjacent to Donaukanal scene; reduced foot traffic at night." },
+  { "id": "ruprechtsplatz", "label": "Ruprechtsplatz alleys", "lat": 48.2115, "lng": 16.3755, "severity": 1, "reason": "Narrow stair alleys behind Ruprechtskirche, dim lighting." },
+  { "id": "fleischmarkt-east", "label": "Fleischmarkt east end", "lat": 48.2110, "lng": 16.3770, "severity": 1, "reason": "Intersects nightlife clusters with sporadic incidents." },
+  { "id": "judenplatz-late", "label": "Judenplatz late", "lat": 48.2113, "lng": 16.3700, "severity": 1, "reason": "Quiet plaza, low foot traffic late." },
+  { "id": "operngasse-passage", "label": "Operngasse pedestrian passage", "lat": 48.2030, "lng": 16.3690, "severity": 1, "reason": "Underpass with reported harassment." }
+]
